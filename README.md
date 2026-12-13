@@ -5,7 +5,7 @@ https://github.com/user-attachments/assets/82f5dab6-2408-4165-8aa3-124a00032a50
 A minimal, end‑to‑end deep‑research agent implemented with AI SDK and Next.js. It mirrors the architecture of Open Deep Research while replacing LangChain/Graph with AI SDK’s streaming, tool calling, and structured outputs. Includes a small UI that surfaces intermediate research updates in real time.
 
 - **Architecture reference**: inspired by Open Deep Research [link](https://github.com/langchain-ai/open_deep_research)
-- **Prod‑ready example**: see `sparka` [link](https://github.com/FranciscoMoretti/sparka)
+- **Related project**: [ChatJS](https://github.com/FranciscoMoretti/chat-js), an open-source toolkit for building AI apps.
 
 ### What you get
 
@@ -112,4 +112,4 @@ pnpm test:types
 ## References
 
 - Open Deep Research (reference architecture): [link](https://github.com/langchain-ai/open_deep_research)
-- Production‑grade variant (with more features, infra, and polish): [link](https://github.com/FranciscoMoretti/sparka)
+- [ChatJS documentation](https://www.chatjs.dev/docs)
